@@ -358,7 +358,7 @@ input:checked + label .buttontext{
 
 .software img{
   height: 11vh;
-  width: 6.3vw;
+  max-width: 6.3vw;
 }
 
 .diagrambox{
